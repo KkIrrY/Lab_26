@@ -1,0 +1,25 @@
+{
+  "mode": "mock",
+  "messages": [
+    {
+      "role": "system",
+      "content": "Отвечай кратко."
+    },
+    {
+      "role": "user",
+      "content": "Как сохранить игру?"
+    },
+    {
+      "role": "assistant",
+      "content": "[ИМИТАЦИЯ] Как сохранить игру?"
+    },
+    {
+      "role": "user",
+      "content": "А как загрузить её?"
+    },
+    {
+      "role": "assistant",
+      "content": "[ИМИТАЦИЯ] А как загрузить её?"
+    }
+  ]
+}
